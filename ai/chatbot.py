@@ -1,11 +1,11 @@
 from transformers import pipeline
 
-from .rag_pipeline import RAGPipeline
-from .weather_service import get_weather
-from .schemes_service import get_scheme
-from .crop_advisor import recommend_crop
-from .market_prices import get_price
-from .disease_detector import detect_disease
+from ai.rag_pipeline import RAGPipeline
+from ai.translator import (
+    detect_language,
+    translate_to_english,
+    translate_to_language
+)
 
 class FarmerChatbot:
 
@@ -20,44 +20,34 @@ class FarmerChatbot:
 
     def ask(self, query):
 
-        q = query.lower()
+        user_lang = detect_language(query)
 
-        if "weather" in q or "rain" in q:
-            return get_weather("Hyderabad")
+        english_query = translate_to_english(
+            query
+        )
 
-        elif "scheme" in q or "subsidy" in q:
-            return get_scheme(q)
+        context = self.rag.retrieve_context(
+            english_query
+        )
 
-        elif "kharif" in q:
-            return recommend_crop("kharif")
-
-        elif "rabi" in q:
-            return recommend_crop("rabi")
-
-        elif "price" in q:
-            crop = q.split()[-1]
-            return get_price(crop)
-
-        elif "yellow" in q or "disease" in q:
-            return detect_disease(q)
-
-        else:
-
-            context = self.rag.search(query)
-
-            prompt = f"""
+        prompt = f"""
 Context:
 {context}
 
 Question:
-{query}
+{english_query}
 
 Answer:
 """
 
-            response = self.llm(
-                prompt,
-                max_new_tokens=200
-            )
+        response = self.llm(
+            prompt,
+            max_new_tokens=200
+        )
 
-            return response[0]["generated_text"]
+        answer = response[0]["generated_text"]
+
+        return translate_to_language(
+            answer,
+            user_lang
+        )
