@@ -1,25 +1,63 @@
-import os
-from dotenv import load_dotenv
-import google.generativeai as genai
+from transformers import pipeline
 
-from ai.prompt_templates import SCHEME_PROMPT
+from .rag_pipeline import RAGPipeline
+from .weather_service import get_weather
+from .schemes_service import get_scheme
+from .crop_advisor import recommend_crop
+from .market_prices import get_price
+from .disease_detector import detect_disease
 
-load_dotenv()
+class FarmerChatbot:
 
-genai.configure(
-    api_key=os.getenv("GEMINI_API_KEY")
-)
+    def __init__(self):
 
-model = genai.GenerativeModel("gemini-1.5-flash")
+        self.rag = RAGPipeline()
 
+        self.llm = pipeline(
+            "text2text-generation",
+            model="google/flan-t5-base"
+        )
 
-def generate_answer(question, context):
+    def ask(self, query):
 
-    prompt = SCHEME_PROMPT.format(
-        context=context,
-        question=question
-    )
+        q = query.lower()
 
-    response = model.generate_content(prompt)
+        if "weather" in q or "rain" in q:
+            return get_weather("Hyderabad")
 
-    return response.text
+        elif "scheme" in q or "subsidy" in q:
+            return get_scheme(q)
+
+        elif "kharif" in q:
+            return recommend_crop("kharif")
+
+        elif "rabi" in q:
+            return recommend_crop("rabi")
+
+        elif "price" in q:
+            crop = q.split()[-1]
+            return get_price(crop)
+
+        elif "yellow" in q or "disease" in q:
+            return detect_disease(q)
+
+        else:
+
+            context = self.rag.search(query)
+
+            prompt = f"""
+Context:
+{context}
+
+Question:
+{query}
+
+Answer:
+"""
+
+            response = self.llm(
+                prompt,
+                max_new_tokens=200
+            )
+
+            return response[0]["generated_text"]
