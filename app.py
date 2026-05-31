@@ -10,7 +10,9 @@ from frontend.nearby_services_ui import show_nearby_services_ui
 from frontend.schemes_ui import show_schemes_ui
 from frontend.weather_ui import show_weather_ui
 
-
+# ----------------------------
+# PAGE CONFIG
+# ----------------------------
 st.set_page_config(
     page_title="RythuMitra AI 🌾",
     layout="wide",
