@@ -335,47 +335,6 @@ def show_crop_ui():
     with col3:
         soil_type = st.selectbox("Soil Type", SOIL_TYPES)
 
-<<<<<<< HEAD
-    with col4:
-        water = st.selectbox("💧 Water Availability", ["High", "Medium", "Low"])
-
-    if st.button("🌾 Recommend Crops"):
-        results = recommend_crop(district, season, soil, water)
-
-        st.write("---")
-        st.subheader("🌾 Top Crop Recommendations")
-
-        if not results:
-            st.warning("No suitable crops found for selected conditions.")
-        else:
-            cols = st.columns(3)
-
-            for i, r in enumerate(results):
-                with cols[i % 3]:
-                    st.markdown(f"""
-                    <div class='card'>
-                        <h4>🌱 {r['crop']}</h4>
-                        <p><span class='tag'>📊 Score: {r['score']}</span></p>
-                        <p>💰 {r['profit']}</p>
-                        <p>⚠️ {r['risk']}</p>
-                        <p>📌 {r['reason']}</p>
-                    </div>
-                    """, unsafe_allow_html=True)
-
-        st.write("---")
-        st.subheader("📌 AI Farming Insights")
-
-        st.markdown(f"""
-        - 🌾 Selected Season: **{season}**
-        - 🌱 Soil Type: **{soil}**
-        - 💧 Water Level: **{water}**
-        - 📍 District: **{district}**
-
-        💡 AI suggests focusing on crops with **low water requirement** and **soil compatibility** for better yield.
-        """)
-
-=======
->>>>>>> 53f9e2ed16bcaf33947060b5b622b065b92ce391
     col4, col5, col6 = st.columns(3)
     with col4:
         water_availability = st.selectbox("Water Availability", WATER_OPTIONS)

@@ -1,13 +1,113 @@
+
+
 import streamlit as st
 
-from frontend.chatbot_ui import show_chatbot_ui
 from frontend.crop_ui import show_crop_ui
-from frontend.dashboard import show_dashboard_ui
-from frontend.market_ui import show_market_ui
-from frontend.nearby_services_ui import show_nearby_services_ui
-from frontend.schemes_ui import show_schemes_ui
-from frontend.weather_ui import show_weather_ui
+from modules.market_price import show_market_prices
 
+# If you later move to full modules, keep these ready:
+# from chatbot_ui import *
+# from dashboard import *
+# from weather_ui import *
+# from market_ui import *
+# from schemes_ui import *
+# from nearby_services_ui import *
+# from disease_ui import *
+
+# ----------------------------
+# PAGE CONFIG
+# ----------------------------
+st.set_page_config(
+    page_title="RythuMitra AI 🌾",
+    layout="wide",
+    page_icon="🌾"
+)
+
+# ----------------------------
+# THEME CSS 🌿
+# ----------------------------
+st.markdown("""
+<style>
+    .main {
+        background-color: #f4fbf6;
+    }
+
+    .title {
+        text-align: center;
+        font-size: 34px;
+        font-weight: bold;
+        color: #2d6a4f;
+    }
+
+    .subtitle {
+        text-align: center;
+        color: #40916c;
+        margin-bottom: 20px;
+    }
+</style>
+""", unsafe_allow_html=True)
+
+# ----------------------------
+# HEADER 🌾
+# ----------------------------
+st.markdown("<div class='title'>🌾 RythuMitra AI</div>", unsafe_allow_html=True)
+st.markdown("<div class='subtitle'>Smart Farmer Ecosystem Platform</div>", unsafe_allow_html=True)
+
+st.write("---")
+
+# ----------------------------
+# SIDEBAR MENU 🚜
+# ----------------------------
+menu = st.sidebar.selectbox(
+    "🚜 Menu",
+    [
+        "Home",
+        "Crop Recommendation",
+        "Market Prices"
+    ]
+)
+
+# ----------------------------
+# HOME PAGE 🏡
+# ----------------------------
+if menu == "Home":
+    st.subheader("👋 Welcome Farmer!")
+
+    st.markdown("""
+    ### 🌾 Features Available:
+    - 🌱 Crop Recommendation System
+    - 🌦️ Weather Insights
+    - 📊 Market Price Tracking
+    - 🏛️ Government Schemes
+    - 🗺️ Nearby Services
+    - 🩺 Disease Detection AI
+    - 🤖 Farming Chatbot
+
+    👉 Select a feature from the sidebar to begin.
+    """)
+
+# ----------------------------
+# CROP RECOMMENDATION MODULE 🌱
+# ----------------------------
+elif menu == "Crop Recommendation":
+    show_crop_ui()
+
+elif menu == "Market Prices":
+ 
+    show_market_prices()
+import streamlit as st
+
+
+
+# Import UI functions from the frontend package
+from frontend.crop_ui import show_crop_ui
+from frontend.chatbot_ui import show_chatbot_ui
+from frontend.dashboard import show_dashboard_ui
+from frontend.weather_ui import show_weather_ui
+from frontend.market_ui import show_market_ui
+from frontend.schemes_ui import show_schemes_ui
+from frontend.nearby_services_ui import show_nearby_services_ui
+# from disease_ui import *
 # ----------------------------
 # PAGE CONFIG
 # ----------------------------
@@ -101,4 +201,8 @@ for label, page_name, _ in PAGES:
 for _, page_name, render_page in PAGES:
     if page_name == st.session_state.selected_page:
         render_page()
+<<<<<<< HEAD
         break
+=======
+        break
+>>>>>>> 8701aee (Rebase : solved the renase confilcts in main)
