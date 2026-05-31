@@ -199,3 +199,4 @@ for _, page_name, render_page in PAGES:
     if page_name == st.session_state.selected_page:
         render_page()
         break
+
