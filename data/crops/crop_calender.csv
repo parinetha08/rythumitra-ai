@@ -1,0 +1,90 @@
+crop_name,season,district,suitable_soil,sowing_month,harvesting_month,crop_duration_days,temperature_range_c,rainfall_requirement_mm,irrigation_need,fertilizer_requirement,recommended_weather,suitable_land_type,profit_level
+Rice,Kharif,Warangal,Black Soil,June,November,120,24-32,800,High,High,Warm and humid,Alluvial,High
+Cotton,Kharif,Warangal,Black Soil,June,November,150,25-35,750,High,High,Hot and dry,Black Soil,High
+Chilli,Rabi,Warangal,Red Soil,October,February,140,20-30,600,Medium,High,Sunny and warm,Loamy,High
+Maize,Kharif,Warangal,Red Soil,June,October,100,22-30,700,Medium,Moderate,Warm and wet,Loamy,Medium
+Tomato,Summer,Warangal,Red Soil,March,June,90,24-34,450,High,High,Hot and dry,Sandy Loam,High
+Onion,Rabi,Warangal,Alluvial,October,March,180,18-28,550,High,Moderate,Cool and dry,Clay Loam,Medium
+Sunflower,Kharif,Warangal,Black Soil,June,October,110,22-32,600,Medium,Moderate,Warm and sunny,Red Soil,Medium
+Vegetables,Summer,Warangal,Loamy Soil,March,June,80,22-32,400,High,High,Hot and dry,Loamy,High
+Green Gram (Moong),Kharif,Warangal,Red Soil,June,September,75,24-32,500,Low,Moderate,Warm and humid,Loamy,Medium
+Rice,Kharif,Karimnagar,Black Soil,June,November,120,24-32,850,High,High,Warm and humid,Alluvial,High
+Maize,Kharif,Karimnagar,Red Soil,June,October,100,22-30,700,Medium,Moderate,Warm and wet,Loamy,Medium
+Turmeric,Summer,Karimnagar,Red Soil,March,December,240,22-33,1400,High,High,Hot and humid,Clay Loam,High
+Groundnut,Kharif,Karimnagar,Red Soil,June,October,120,24-34,650,Low,Moderate,Warm and dry,Sandy Loam,High
+Black Gram (Urad),Kharif,Karimnagar,Red Soil,June,September,85,24-34,550,Low,Moderate,Warm and humid,Loamy,Medium
+Onion,Rabi,Karimnagar,Loamy Soil,October,March,180,16-25,500,High,Moderate,Cool and dry,Clay Loam,Medium
+Sugarcane,Summer,Karimnagar,Alluvial,February,December,330,22-35,1200,High,High,Humid and warm,Alluvial,High
+Banana,Summer,Karimnagar,Loamy Soil,February,December,365,24-32,1300,High,High,Humid and warm,Loamy,High
+Vegetables,Summer,Karimnagar,Red Soil,March,June,80,22-32,450,High,High,Hot and dry,Loamy,High
+Turmeric,Summer,Nizamabad,Red Soil,March,December,240,22-33,1350,High,High,Hot and humid,Clay Loam,High
+Sugarcane,Summer,Nizamabad,Alluvial,February,December,330,22-35,1300,High,High,Humid and warm,Alluvial,High
+Rice,Kharif,Nizamabad,Black Soil,June,November,120,24-32,850,High,High,Warm and humid,Alluvial,High
+Maize,Kharif,Nizamabad,Red Soil,June,October,100,22-30,700,Medium,Moderate,Warm and wet,Loamy,Medium
+Soybean,Kharif,Nizamabad,Red Soil,June,September,120,22-32,650,Medium,Moderate,Warm and humid,Loamy,Medium
+Red Gram (Tur),Kharif,Nizamabad,Black Soil,June,October,130,24-32,600,Low,Moderate,Warm and humid,Alluvial,Medium
+Tomato,Summer,Nizamabad,Loamy Soil,March,June,90,24-34,500,High,High,Hot and dry,Sandy Loam,High
+Banana,Summer,Nizamabad,Loamy Soil,February,December,365,24-32,1200,High,High,Humid and warm,Loamy,High
+Sunflower,Kharif,Nizamabad,Red Soil,June,October,110,22-32,600,Medium,Moderate,Warm and sunny,Red Soil,Medium
+Red Gram (Tur),Kharif,Medak,Black Soil,June,October,130,24-32,600,Low,Moderate,Warm and humid,Alluvial,Medium
+Vegetables,Summer,Medak,Loamy Soil,March,June,80,22-32,450,High,High,Hot and dry,Loamy,High
+Maize,Kharif,Medak,Red Soil,June,October,100,22-30,700,Medium,Moderate,Warm and wet,Loamy,Medium
+Green Gram (Moong),Kharif,Medak,Red Soil,June,September,75,24-32,500,Low,Moderate,Warm and humid,Loamy,Medium
+Cotton,Kharif,Medak,Black Soil,June,November,150,25-35,750,High,High,Hot and dry,Black Soil,High
+Onion,Rabi,Medak,Loamy Soil,October,March,180,16-25,500,High,Moderate,Cool and dry,Clay Loam,Medium
+Rice,Kharif,Medak,Alluvial,June,November,120,24-32,800,High,High,Warm and humid,Alluvial,High
+Sunflower,Kharif,Medak,Red Soil,June,October,110,22-32,600,Medium,Moderate,Warm and sunny,Red Soil,Medium
+Groundnut,Kharif,Medak,Red Soil,June,October,120,24-34,650,Low,Moderate,Warm and dry,Sandy Loam,High
+Millets,Kharif,Adilabad,Red Soil,June,September,90,24-34,500,Low,Low,Warm and dry,Sandy Loam,Medium
+Cotton,Kharif,Adilabad,Black Soil,June,November,150,25-35,750,High,High,Hot and dry,Black Soil,High
+Soybean,Kharif,Adilabad,Loamy Soil,June,September,120,22-32,650,Medium,Moderate,Warm and humid,Loamy,Medium
+Turmeric,Summer,Adilabad,Red Soil,March,December,240,22-33,1350,High,High,Hot and humid,Clay Loam,High
+Rice,Kharif,Adilabad,Alluvial,June,November,120,24-32,850,High,High,Warm and humid,Alluvial,High
+Banana,Summer,Adilabad,Loamy Soil,February,December,365,24-32,1200,High,High,Humid and warm,Loamy,High
+Red Gram (Tur),Kharif,Adilabad,Black Soil,June,October,130,24-32,600,Low,Moderate,Warm and humid,Alluvial,Medium
+Tomato,Summer,Adilabad,Loamy Soil,March,June,90,24-34,500,High,High,Hot and dry,Sandy Loam,High
+Vegetables,Summer,Adilabad,Loamy Soil,March,June,80,22-32,450,High,High,Hot and dry,Loamy,High
+Chilli,Rabi,Guntur,Red Soil,October,February,140,20-30,650,Medium,High,Sunny and warm,Loamy,High
+Cotton,Kharif,Guntur,Black Soil,June,November,150,25-35,750,High,High,Hot and dry,Black Soil,High
+Tobacco,Rabi,Guntur,Loamy Soil,October,May,210,20-32,900,High,High,Humid and warm,Loamy,High
+Tomato,Summer,Guntur,Loamy Soil,March,June,90,24-34,500,High,High,Hot and dry,Sandy Loam,High
+Rice,Kharif,Guntur,Alluvial,June,November,120,24-32,850,High,High,Warm and humid,Alluvial,High
+Sugarcane,Summer,Guntur,Alluvial,February,December,330,22-35,1200,High,High,Humid and warm,Alluvial,High
+Banana,Summer,Guntur,Loamy Soil,February,December,365,24-32,1200,High,High,Humid and warm,Loamy,High
+Green Gram (Moong),Kharif,Guntur,Red Soil,June,September,75,24-32,500,Low,Moderate,Warm and humid,Loamy,Medium
+Onion,Rabi,Guntur,Loamy Soil,October,March,180,16-25,500,High,Moderate,Cool and dry,Clay Loam,Medium
+Rice,Kharif,Krishna,Alluvial,June,November,120,24-32,850,High,High,Warm and humid,Alluvial,High
+Sugarcane,Summer,Krishna,Alluvial,February,December,330,22-35,1200,High,High,Humid and warm,Alluvial,High
+Banana,Summer,Krishna,Loamy Soil,February,December,365,24-32,1200,High,High,Humid and warm,Loamy,High
+Tomato,Summer,Krishna,Loamy Soil,March,June,90,24-34,500,High,High,Hot and dry,Sandy Loam,High
+Maize,Kharif,Krishna,Red Soil,June,October,100,22-30,700,Medium,Moderate,Warm and wet,Loamy,Medium
+Vegetables,Summer,Krishna,Loamy Soil,March,June,80,22-32,450,High,High,Hot and dry,Loamy,High
+Black Gram (Urad),Kharif,Krishna,Red Soil,June,September,85,24-34,550,Low,Moderate,Warm and humid,Loamy,Medium
+Red Gram (Tur),Kharif,Krishna,Black Soil,June,October,130,24-32,600,Low,Moderate,Warm and humid,Alluvial,Medium
+Sunflower,Kharif,Krishna,Red Soil,June,October,110,22-32,600,Medium,Moderate,Warm and sunny,Red Soil,Medium
+Bengal Gram (Chana),Rabi,Kurnool,Red Soil,October,March,120,18-28,450,Low,Moderate,Cool and dry,Loamy,Medium
+Onion,Rabi,Kurnool,Loamy Soil,October,March,180,16-25,500,High,Moderate,Cool and dry,Clay Loam,Medium
+Groundnut,Kharif,Kurnool,Red Soil,June,October,120,24-34,650,Low,Moderate,Warm and dry,Sandy Loam,High
+Cotton,Kharif,Kurnool,Black Soil,June,November,150,25-35,750,High,High,Hot and dry,Black Soil,High
+Millets,Kharif,Kurnool,Red Soil,June,September,90,24-34,500,Low,Low,Warm and dry,Sandy Loam,Medium
+Sunflower,Kharif,Kurnool,Red Soil,June,October,110,22-32,600,Medium,Moderate,Warm and sunny,Red Soil,Medium
+Vegetables,Summer,Kurnool,Loamy Soil,March,June,80,22-32,450,High,High,Hot and dry,Loamy,High
+Green Gram (Moong),Kharif,Kurnool,Red Soil,June,September,75,24-32,500,Low,Moderate,Warm and humid,Loamy,Medium
+Rice,Kharif,Nellore,Alluvial,June,November,120,24-32,850,High,High,Warm and humid,Alluvial,High
+Black Gram (Urad),Rabi,Nellore,Red Soil,October,February,85,20-30,500,Low,Moderate,Cool and dry,Loamy,Medium
+Green Gram (Moong),Rabi,Nellore,Red Soil,October,February,75,20-30,500,Low,Moderate,Cool and dry,Loamy,Medium
+Onion,Rabi,Nellore,Loamy Soil,October,March,180,16-25,500,High,Moderate,Cool and dry,Clay Loam,Medium
+Banana,Summer,Nellore,Loamy Soil,February,December,365,24-32,1200,High,High,Humid and warm,Loamy,High
+Sugarcane,Summer,Nellore,Alluvial,February,December,330,22-35,1200,High,High,Humid and warm,Alluvial,High
+Vegetables,Summer,Nellore,Loamy Soil,March,June,80,22-32,450,High,High,Hot and dry,Loamy,High
+Tomato,Summer,Nellore,Loamy Soil,March,June,90,24-34,500,High,High,Hot and dry,Sandy Loam,High
+Red Gram (Tur),Kharif,Nellore,Black Soil,June,October,130,24-32,600,Low,Moderate,Warm and humid,Alluvial,Medium
+Groundnut,Kharif,Anantapur,Red Soil,June,October,120,24-34,650,Low,Moderate,Warm and dry,Sandy Loam,High
+Millets,Kharif,Anantapur,Red Soil,June,September,90,24-34,500,Low,Low,Warm and dry,Sandy Loam,Medium
+Sunflower,Kharif,Anantapur,Red Soil,June,October,110,22-32,600,Medium,Moderate,Warm and sunny,Red Soil,Medium
+Cotton,Kharif,Anantapur,Black Soil,June,November,150,25-35,750,High,High,Hot and dry,Black Soil,High
+Onion,Rabi,Anantapur,Loamy Soil,October,March,180,16-25,500,High,Moderate,Cool and dry,Clay Loam,Medium
+Tomato,Summer,Anantapur,Loamy Soil,March,June,90,24-34,500,High,High,Hot and dry,Sandy Loam,High
+Bengal Gram (Chana),Rabi,Anantapur,Red Soil,October,March,120,18-28,450,Low,Moderate,Cool and dry,Loamy,Medium
+Green Gram (Moong),Kharif,Anantapur,Red Soil,June,September,75,24-32,500,Low,Moderate,Warm and humid,Loamy,Medium
+Vegetables,Summer,Anantapur,Loamy Soil,March,June,80,22-32,450,High,High,Hot and dry,Loamy,High

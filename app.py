@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 import streamlit as st
 
 from frontend.crop_ui import show_crop_ui
@@ -96,6 +97,19 @@ elif menu == "Market Prices":
 =======
 import streamlit as st
 
+=======
+import streamlit as st
+
+# Import UI functions from the frontend package
+from frontend.crop_ui import show_crop_ui
+from frontend.chatbot_ui import show_chatbot_ui
+from frontend.dashboard import show_dashboard_ui
+from frontend.weather_ui import show_weather_ui
+from frontend.market_ui import show_market_ui
+from frontend.schemes_ui import show_schemes_ui
+from frontend.nearby_services_ui import show_nearby_services_ui
+# from disease_ui import *
+>>>>>>> 53f9e2ed16bcaf33947060b5b622b065b92ce391
 from frontend.chatbot_ui import show_chatbot_ui
 from frontend.crop_ui import show_crop_ui
 from frontend.dashboard import show_dashboard_ui
@@ -194,4 +208,7 @@ for _, page_name, render_page in PAGES:
     if page_name == st.session_state.selected_page:
         render_page()
         break
+<<<<<<< HEAD
 >>>>>>> a4ef66c4491c70ab28a8fb162bad437f4727cd48
+=======
+>>>>>>> 53f9e2ed16bcaf33947060b5b622b065b92ce391

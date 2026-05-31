@@ -335,6 +335,7 @@ def show_crop_ui():
     with col3:
         soil_type = st.selectbox("Soil Type", SOIL_TYPES)
 
+<<<<<<< HEAD
     with col4:
         water = st.selectbox("💧 Water Availability", ["High", "Medium", "Low"])
 
@@ -373,6 +374,8 @@ def show_crop_ui():
         💡 AI suggests focusing on crops with **low water requirement** and **soil compatibility** for better yield.
         """)
 
+=======
+>>>>>>> 53f9e2ed16bcaf33947060b5b622b065b92ce391
     col4, col5, col6 = st.columns(3)
     with col4:
         water_availability = st.selectbox("Water Availability", WATER_OPTIONS)
