@@ -2,17 +2,14 @@
 
 import streamlit as st
 
+from frontend.chatbot_ui import show_chatbot_ui
 from frontend.crop_ui import show_crop_ui
-from modules.market_price import show_market_prices
+from frontend.dashboard import show_dashboard_ui
+from frontend.market_ui import show_market_ui
+from frontend.nearby_services_ui import show_nearby_services_ui
+from frontend.schemes_ui import show_schemes_ui
+from frontend.weather_ui import show_weather_ui
 
-# If you later move to full modules, keep these ready:
-# from chatbot_ui import *
-# from dashboard import *
-# from weather_ui import *
-# from market_ui import *
-# from schemes_ui import *
-# from nearby_services_ui import *
-# from disease_ui import *
 
 # ----------------------------
 # PAGE CONFIG
@@ -201,8 +198,5 @@ for label, page_name, _ in PAGES:
 for _, page_name, render_page in PAGES:
     if page_name == st.session_state.selected_page:
         render_page()
-<<<<<<< HEAD
         break
-=======
-        break
->>>>>>> 8701aee (Rebase : solved the renase confilcts in main)
+
