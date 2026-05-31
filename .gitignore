@@ -2,6 +2,7 @@
 .env
 .env.local
 .env.*.local
+*.env
 
 # Python
 __pycache__/
@@ -35,6 +36,7 @@ ENV/
 env.bak/
 venv.bak/
 .venv/
+.venv/
 
 # IDE and Editors
 .vscode/
@@ -58,7 +60,6 @@ htmlcov/
 .hypothesis/
 *.cover
 .nose*
-.pytest_cache/
 
 # Jupyter Notebook
 .ipynb_checkpoints/
@@ -67,6 +68,7 @@ htmlcov/
 # Data and Logs
 *.log
 logs/
+*.dat
 
 # Streamlit
 .streamlit/
@@ -80,14 +82,150 @@ logs/
 .DS_Store
 Thumbs.db
 
-# Optional debugging port for VSCode
-.vscode-debug
-
 # Temporary files
 *.tmp
 *.temp
 .temp/
+tmp/
+temp/
 
 # Node modules (if any frontend build tools)
 node_modules/
 npm-debug.log
+yarn-error.log
+package-lock.json
+
+# Machine Learning Models
+*.pkl
+*.pickle
+*.h5
+*.hdf5
+*.model
+*.pt
+*.pth
+*.onnx
+*.ckpt
+*.weights
+models/
+model/
+checkpoints/
+
+# Database Files
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Data Files (generated/large datasets)
+*.csv
+*.xlsx
+*.xls
+*.parquet
+*.feather
+*.arrow
+
+# Uploads and Downloads
+uploads/
+downloads/
+exports/
+
+# Backup Files
+*.bak
+*.backup
+*.old
+
+# Docker
+docker-compose.override.yml
+.docker/
+
+# Coverage and profiling
+.coverage
+htmlcov/
+.coverage.*
+.coveragerc
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.prof
+*.profraw
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+pip-wheel-metadata/
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# Sphinx documentation
+docs/_build/
+
+# PyBuilder
+target/
+
+# IPython
+profile_default/
+ipython_config.py
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# Pytype static type analyzer
+.pytype/
+
+# Cython debug symbols
+cython_debug/
+
+# AWS
+.aws/
+*.credentials
+
+# Secrets and Keys
+secrets/
+keys/
+*.key
+*.pem
+*.cert
+
+# Local configuration
+config.local.py
+local_settings.py

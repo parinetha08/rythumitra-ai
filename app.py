@@ -133,9 +133,14 @@ st.markdown(
         }
 
         [data-testid="stSidebar"] {
-            background:
-                radial-gradient(circle at 20% 0%, rgba(249, 178, 51, 0.42), transparent 30%),
-                linear-gradient(180deg, #123526 0%, #1f5b3e 50%, #e9f6e6 50%, #fff8e8 100%);
+            background: #123526 !important;
+            background-image: none !important;
+            background-color: #123526 !important;
+        }
+
+        [data-testid="stSidebar"] > div,
+        [data-testid="stSidebar"] > div > div {
+            background: transparent !important;
         }
 
         [data-testid="stSidebar"] h2,
@@ -146,7 +151,7 @@ st.markdown(
         [data-testid="stSidebar"] .stButton > button {
             width: 100%;
             min-height: 58px;
-            border: 1px solid rgba(255, 255, 255, 0.24);
+            border: 1px solid rgba(255, 255, 255, 0.16);
             border-radius: 8px;
             background: linear-gradient(
                 135deg,
@@ -158,12 +163,12 @@ st.markdown(
             font-weight: 850;
             text-align: left;
             padding: 0.8rem 0.95rem;
-            box-shadow: 0 10px 24px rgba(13, 47, 31, 0.13);
+            box-shadow: 0 10px 24px rgba(13, 47, 31, 0.12);
             transition: all 160ms ease;
         }
 
         [data-testid="stSidebar"] .stButton > button:hover {
-            background: #f9b233;
+            background: linear-gradient(135deg, rgba(249, 178, 51, 0.95), rgba(255, 255, 255, 0.95));
             border-color: #f9b233;
             color: #173d2b;
             transform: translateX(3px);
