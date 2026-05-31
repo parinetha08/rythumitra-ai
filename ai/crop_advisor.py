@@ -1,4 +1,24 @@
 def recommend_crop(season):
+<<<<<<< HEAD
+
+    season = season.lower()
+
+    crops = {
+        "kharif": [
+            "Paddy",
+            "Cotton",
+            "Maize"
+        ],
+
+        "rabi": [
+            "Wheat",
+            "Chickpea",
+            "Sunflower"
+        ],
+
+        "summer": [
+            "Groundnut",
+=======
     """
     Recommends crops based on the agricultural season in Telangana.
     """
@@ -25,12 +45,19 @@ def recommend_crop(season):
             "Green Gram",
             "Sesamum",
             "Watermelon",
+>>>>>>> a4ef66c4491c70ab28a8fb162bad437f4727cd48
             "Vegetables"
         ]
     }
 
+<<<<<<< HEAD
+    return crops.get(
+        season,
+        ["No recommendation available"]
+=======
     # Fallback to a clear error array if a season doesn't match
     return crops.get(
         season,
         ["No crop recommendation found for this season"]
+>>>>>>> a4ef66c4491c70ab28a8fb162bad437f4727cd48
     )
