@@ -1,16 +1,12 @@
 import streamlit as st
 
-# Import your crop UI function
-from crop_ui import show_crop_ui
-
-# If you later move to full modules, keep these ready:
-# from chatbot_ui import *
-# from dashboard import *
-# from weather_ui import *
-# from market_ui import *
-# from schemes_ui import *
-# from nearby_services_ui import *
-# from disease_ui import *
+from frontend.chatbot_ui import show_chatbot_ui
+from frontend.crop_ui import show_crop_ui
+from frontend.dashboard import show_dashboard_ui
+from frontend.market_ui import show_market_ui
+from frontend.nearby_services_ui import show_nearby_services_ui
+from frontend.schemes_ui import show_schemes_ui
+from frontend.weather_ui import show_weather_ui
 
 # ----------------------------
 # PAGE CONFIG

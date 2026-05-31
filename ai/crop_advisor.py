@@ -1,27 +1,36 @@
 def recommend_crop(season):
-
-    season = season.lower()
+    """
+    Recommends crops based on the agricultural season in Telangana.
+    """
+    # Clean up the input string by converting to lowercase and stripping extra spaces
+    if not season:
+        return ["No recommendation available"]
+        
+    season = str(season).strip().lower()
 
     crops = {
         "kharif": [
-            "Paddy",
+            "Paddy (Rice)",
             "Cotton",
-            "Maize"
+            "Maize (Corn)",
+            "Red Gram"
         ],
-
         "rabi": [
-            "Wheat",
-            "Chickpea",
+            "Bengal Gram (Chickpea)",
+            "Groundnut",
+            "Maize",
             "Sunflower"
         ],
-
         "summer": [
-            "Groundnut",
+            "Green Gram",
+            "Sesamum",
+            "Watermelon",
             "Vegetables"
         ]
     }
 
+    # Fallback to a clear error array if a season doesn't match
     return crops.get(
         season,
-        ["No recommendation available"]
+        ["No crop recommendation found for this season"]
     )
