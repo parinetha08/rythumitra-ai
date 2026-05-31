@@ -1,0 +1,133 @@
+district,soil_type,soil_texture,soil_ph,nitrogen_level,phosphorus_level,potassium_level,organic_matter_percent,water_holding_capacity,drainage_quality,fertility_level,suitable_crop,irrigation_need,average_temperature_c,rainfall_requirement_mm,recommended_fertilizer,crop_suitability_score,farming_tip
+Warangal,Black Soil,Fine,7.0,61,50,57,3.6,High,Moderate,High,Rice,High,24,923,NPK Fertilizer,96,Maintain saturated soil and good weed control.
+Warangal,Black Soil,Fine,6.9,44,25,31,2.5,Medium,Moderate,Medium,Cotton,Medium,22,572,NPK Fertilizer,81,Ensure good drainage and pest monitoring.
+Warangal,Loamy Soil,Medium,6.7,47,26,34,2.7,Medium,Good,Medium,Maize,Medium,19,641,NPK Fertilizer,88,Use hybrid seeds and proper spacing.
+Warangal,Black Soil,Fine,7.0,24,34,43,2.3,Low,Moderate,Medium,Groundnut,Low,29,456,NPK Fertilizer,73,Avoid waterlogging and maintain loose soil.
+Warangal,Loamy Soil,Medium,7.3,62,57,51,4.9,High,Good,High,Sugarcane,High,29,1372,NPK Fertilizer,92,Maintain high moisture and nutrient-rich soil.
+Warangal,Loamy Soil,Medium,7.2,42,25,43,2.3,High,Good,Medium,Chilli,High,27,633,NPK Fertilizer,82,Use drip irrigation and harvest regularly.
+Warangal,Black Soil,Fine,6.9,36,30,46,2.4,High,Moderate,High,Tomato,High,29,489,NPK Fertilizer,86,Provide shelter from heat and stake plants.
+Warangal,Red Soil,Medium,7.0,26,15,32,2.0,Medium,Moderate,Medium,Onion,Medium,28,532,NPK Fertilizer,75,Maintain uniform moisture and protect bulbs.
+Warangal,Loamy Soil,Medium,5.9,47,41,36,2.8,High,Good,High,Turmeric,High,26,1416,NPK Fertilizer,87,Use organic mulch and avoid water stagnation.
+Warangal,Black Soil,Fine,7.0,33,22,30,2.0,Medium,Moderate,Medium,Sunflower,Medium,26,657,NPK Fertilizer,77,Prefer well-drained soil and full sun exposure.
+Karimnagar,Clayey Soil,Fine,7.2,57,46,42,3.0,High,Poor,High,Rice,High,32,1361,NPK Fertilizer,87,Maintain saturated soil and good weed control.
+Karimnagar,Red Soil,Medium,7.2,37,32,44,2.8,Medium,Moderate,Medium,Cotton,Medium,18,731,NPK Fertilizer,88,Ensure good drainage and pest monitoring.
+Karimnagar,Clayey Soil,Fine,7.0,38,45,45,2.3,Medium,Poor,Medium,Maize,Medium,28,766,NPK Fertilizer,82,Use hybrid seeds and proper spacing.
+Karimnagar,Red Soil,Medium,6.6,24,25,35,1.8,Low,Moderate,Medium,Groundnut,Low,20,633,NPK Fertilizer,81,Avoid waterlogging and maintain loose soil.
+Karimnagar,Loamy Soil,Medium,6.6,66,55,73,4.0,High,Good,High,Sugarcane,High,33,1145,NPK Fertilizer,95,Maintain high moisture and nutrient-rich soil.
+Karimnagar,Clayey Soil,Fine,6.7,34,29,26,2.7,High,Poor,Medium,Chilli,High,27,679,NPK Fertilizer,79,Use drip irrigation and harvest regularly.
+Karimnagar,Red Soil,Medium,6.8,31,30,31,2.7,High,Moderate,High,Tomato,High,18,623,NPK Fertilizer,84,Provide shelter from heat and stake plants.
+Karimnagar,Loamy Soil,Medium,6.7,20,15,43,2.8,Medium,Good,Medium,Onion,Medium,20,451,NPK Fertilizer,84,Maintain uniform moisture and protect bulbs.
+Karimnagar,Clayey Soil,Fine,5.9,31,25,50,3.5,High,Poor,High,Turmeric,High,34,1418,NPK Fertilizer,87,Use organic mulch and avoid water stagnation.
+Karimnagar,Red Soil,Medium,7.4,20,21,23,2.7,Medium,Moderate,Medium,Sunflower,Medium,28,694,NPK Fertilizer,70,Prefer well-drained soil and full sun exposure.
+Nizamabad,Black Soil,Fine,6.1,48,41,59,4.3,High,Moderate,High,Rice,High,32,1156,NPK Fertilizer,96,Maintain saturated soil and good weed control.
+Nizamabad,Black Soil,Fine,7.2,39,38,37,2.0,Medium,Moderate,Medium,Cotton,Medium,23,637,NPK Fertilizer,92,Ensure good drainage and pest monitoring.
+Nizamabad,Alluvial Soil,Fine,6.5,30,25,40,1.9,Medium,Good,Medium,Maize,Medium,27,840,NPK Fertilizer,86,Use hybrid seeds and proper spacing.
+Nizamabad,Black Soil,Fine,6.5,27,19,26,2.8,Low,Moderate,Medium,Groundnut,Low,20,515,NPK Fertilizer,88,Avoid waterlogging and maintain loose soil.
+Nizamabad,Loamy Soil,Medium,7.2,65,57,80,4.7,High,Good,High,Sugarcane,High,30,1231,NPK Fertilizer,88,Maintain high moisture and nutrient-rich soil.
+Nizamabad,Alluvial Soil,Fine,7.2,28,23,33,2.1,High,Good,Medium,Chilli,High,27,606,NPK Fertilizer,84,Use drip irrigation and harvest regularly.
+Nizamabad,Black Soil,Fine,6.1,42,21,48,3.7,High,Moderate,High,Tomato,High,27,545,NPK Fertilizer,91,Provide shelter from heat and stake plants.
+Nizamabad,Loamy Soil,Medium,7.4,34,16,45,1.9,Medium,Good,Medium,Onion,Medium,22,523,NPK Fertilizer,78,Maintain uniform moisture and protect bulbs.
+Nizamabad,Alluvial Soil,Fine,6.8,41,37,34,2.6,High,Good,High,Turmeric,High,28,1251,NPK Fertilizer,92,Use organic mulch and avoid water stagnation.
+Nizamabad,Black Soil,Fine,6.3,33,28,33,2.8,Medium,Moderate,Medium,Sunflower,Medium,29,625,NPK Fertilizer,72,Prefer well-drained soil and full sun exposure.
+Medak,Red Soil,Medium,5.9,52,52,54,3.5,High,Moderate,High,Rice,High,26,1374,NPK Fertilizer,97,Maintain saturated soil and good weed control.
+Medak,Red Soil,Medium,7.7,39,29,40,2.4,Medium,Moderate,Medium,Cotton,Medium,26,570,NPK Fertilizer,88,Ensure good drainage and pest monitoring.
+Medak,Laterite Soil,Coarse,7.0,56,41,40,2.1,Medium,Poor,Medium,Maize,Medium,29,829,NPK Fertilizer,81,Use hybrid seeds and proper spacing.
+Medak,Red Soil,Medium,6.8,27,30,29,2.3,Low,Moderate,Medium,Groundnut,Low,28,501,NPK Fertilizer,84,Avoid waterlogging and maintain loose soil.
+Medak,Loamy Soil,Medium,6.9,54,60,70,3.2,High,Good,High,Sugarcane,High,26,1214,NPK Fertilizer,93,Maintain high moisture and nutrient-rich soil.
+Medak,Laterite Soil,Coarse,7.0,28,21,39,2.7,High,Poor,Medium,Chilli,High,20,554,NPK Fertilizer,80,Use drip irrigation and harvest regularly.
+Medak,Red Soil,Medium,6.3,38,23,44,3.2,High,Moderate,High,Tomato,High,23,626,NPK Fertilizer,94,Provide shelter from heat and stake plants.
+Medak,Loamy Soil,Medium,6.3,28,28,31,2.0,Medium,Good,Medium,Onion,Medium,28,479,NPK Fertilizer,88,Maintain uniform moisture and protect bulbs.
+Medak,Laterite Soil,Coarse,6.1,35,31,44,2.6,High,Poor,High,Turmeric,High,26,1544,NPK Fertilizer,93,Use organic mulch and avoid water stagnation.
+Medak,Red Soil,Medium,6.6,25,23,35,1.8,Medium,Moderate,Medium,Sunflower,Medium,18,507,NPK Fertilizer,86,Prefer well-drained soil and full sun exposure.
+Adilabad,Sandy Soil,Coarse,6.6,57,47,48,3.9,High,Good,High,Rice,High,30,1207,NPK Fertilizer,85,Maintain saturated soil and good weed control.
+Adilabad,Sandy Soil,Coarse,7.8,54,29,44,3.0,Medium,Good,Medium,Cotton,Medium,26,560,NPK Fertilizer,78,Ensure good drainage and pest monitoring.
+Adilabad,Red Soil,Medium,6.2,56,36,43,1.9,Medium,Moderate,Medium,Maize,Medium,31,700,NPK Fertilizer,88,Use hybrid seeds and proper spacing.
+Adilabad,Sandy Soil,Coarse,6.8,33,19,35,1.8,Low,Good,Medium,Groundnut,Low,18,629,NPK Fertilizer,87,Avoid waterlogging and maintain loose soil.
+Adilabad,Sandy Soil,Coarse,6.7,53,36,61,3.2,High,Good,High,Sugarcane,High,24,1440,NPK Fertilizer,91,Maintain high moisture and nutrient-rich soil.
+Adilabad,Red Soil,Medium,6.2,28,27,31,3.0,High,Moderate,Medium,Chilli,High,22,505,NPK Fertilizer,89,Use drip irrigation and harvest regularly.
+Adilabad,Sandy Soil,Coarse,6.2,42,33,34,3.7,High,Good,High,Tomato,High,22,650,NPK Fertilizer,92,Provide shelter from heat and stake plants.
+Adilabad,Laterite Soil,Coarse,6.8,27,25,33,2.5,Medium,Poor,Medium,Onion,Medium,19,364,NPK Fertilizer,90,Maintain uniform moisture and protect bulbs.
+Adilabad,Red Soil,Medium,6.0,52,38,41,3.5,High,Moderate,High,Turmeric,High,30,1446,NPK Fertilizer,91,Use organic mulch and avoid water stagnation.
+Adilabad,Sandy Soil,Coarse,7.2,33,29,21,2.8,Medium,Good,Medium,Sunflower,Medium,29,608,NPK Fertilizer,70,Prefer well-drained soil and full sun exposure.
+Guntur,Loamy Soil,Medium,6.2,51,55,45,4.4,High,Good,High,Rice,High,33,1319,NPK Fertilizer,96,Maintain saturated soil and good weed control.
+Guntur,Loamy Soil,Medium,7.3,39,26,49,2.5,Medium,Good,Medium,Cotton,Medium,28,720,NPK Fertilizer,91,Ensure good drainage and pest monitoring.
+Guntur,Red Soil,Medium,6.0,42,31,54,3.0,Medium,Moderate,Medium,Maize,Medium,29,655,NPK Fertilizer,84,Use hybrid seeds and proper spacing.
+Guntur,Loamy Soil,Medium,6.0,21,18,36,1.8,Low,Good,Medium,Groundnut,Low,26,487,NPK Fertilizer,83,Avoid waterlogging and maintain loose soil.
+Guntur,Loamy Soil,Medium,7.5,58,60,69,5.0,High,Good,High,Sugarcane,High,34,1071,NPK Fertilizer,89,Maintain high moisture and nutrient-rich soil.
+Guntur,Red Soil,Medium,7.0,36,31,44,2.1,High,Moderate,Medium,Chilli,High,28,720,NPK Fertilizer,88,Use drip irrigation and harvest regularly.
+Guntur,Loamy Soil,Medium,7.0,30,30,52,3.5,High,Good,High,Tomato,High,31,437,NPK Fertilizer,84,Provide shelter from heat and stake plants.
+Guntur,Alluvial Soil,Fine,6.2,20,26,35,2.2,Medium,Good,Medium,Onion,Medium,29,490,NPK Fertilizer,78,Maintain uniform moisture and protect bulbs.
+Guntur,Red Soil,Medium,5.9,45,33,34,3.5,High,Moderate,High,Turmeric,High,30,1491,NPK Fertilizer,89,Use organic mulch and avoid water stagnation.
+Guntur,Loamy Soil,Medium,7.1,23,26,26,2.3,Medium,Good,Medium,Sunflower,Medium,31,681,NPK Fertilizer,75,Prefer well-drained soil and full sun exposure.
+Krishna,Clayey Soil,Fine,6.4,49,41,40,4.3,High,Poor,High,Rice,High,33,1363,NPK Fertilizer,93,Maintain saturated soil and good weed control.
+Krishna,Alluvial Soil,Fine,7.8,39,35,44,2.2,Medium,Good,Medium,Cotton,Medium,20,595,NPK Fertilizer,91,Ensure good drainage and pest monitoring.
+Krishna,Clayey Soil,Fine,6.2,36,27,42,2.0,Medium,Poor,Medium,Maize,Medium,27,697,NPK Fertilizer,76,Use hybrid seeds and proper spacing.
+Krishna,Alluvial Soil,Fine,6.6,23,29,27,2.3,Low,Good,Medium,Groundnut,Low,29,500,NPK Fertilizer,72,Avoid waterlogging and maintain loose soil.
+Krishna,Loamy Soil,Medium,6.9,52,60,74,4.9,High,Good,High,Sugarcane,High,31,1328,NPK Fertilizer,89,Maintain high moisture and nutrient-rich soil.
+Krishna,Clayey Soil,Fine,6.8,33,38,41,2.3,High,Poor,Medium,Chilli,High,27,583,NPK Fertilizer,84,Use drip irrigation and harvest regularly.
+Krishna,Alluvial Soil,Fine,6.6,26,39,37,2.3,High,Good,High,Tomato,High,30,541,NPK Fertilizer,86,Provide shelter from heat and stake plants.
+Krishna,Loamy Soil,Medium,6.9,24,28,45,3.0,Medium,Good,Medium,Onion,Medium,21,454,NPK Fertilizer,90,Maintain uniform moisture and protect bulbs.
+Krishna,Clayey Soil,Fine,5.8,33,39,50,3.6,High,Poor,High,Turmeric,High,33,1288,NPK Fertilizer,94,Use organic mulch and avoid water stagnation.
+Krishna,Alluvial Soil,Fine,7.5,21,19,23,2.2,Medium,Good,Medium,Sunflower,Medium,30,577,NPK Fertilizer,82,Prefer well-drained soil and full sun exposure.
+Nellore,Sandy Soil,Coarse,6.6,46,41,58,3.0,High,Good,High,Rice,High,34,1302,NPK Fertilizer,96,Maintain saturated soil and good weed control.
+Nellore,Sandy Soil,Coarse,6.4,54,31,46,2.9,Medium,Good,Medium,Cotton,Medium,19,666,NPK Fertilizer,89,Ensure good drainage and pest monitoring.
+Nellore,Alluvial Soil,Fine,6.0,38,32,53,1.8,Medium,Good,Medium,Maize,Medium,28,731,NPK Fertilizer,86,Use hybrid seeds and proper spacing.
+Nellore,Sandy Soil,Coarse,6.9,39,29,41,2.2,Low,Good,Medium,Groundnut,Low,18,520,NPK Fertilizer,76,Avoid waterlogging and maintain loose soil.
+Nellore,Loamy Soil,Medium,7.3,47,38,74,4.6,High,Good,High,Sugarcane,High,24,1072,NPK Fertilizer,91,Maintain high moisture and nutrient-rich soil.
+Nellore,Alluvial Soil,Fine,6.8,40,25,34,2.4,High,Good,Medium,Chilli,High,19,712,NPK Fertilizer,83,Use drip irrigation and harvest regularly.
+Nellore,Sandy Soil,Coarse,6.9,37,30,48,2.4,High,Good,High,Tomato,High,32,501,NPK Fertilizer,90,Provide shelter from heat and stake plants.
+Nellore,Loamy Soil,Medium,6.5,34,24,37,1.8,Medium,Good,Medium,Onion,Medium,29,403,NPK Fertilizer,79,Maintain uniform moisture and protect bulbs.
+Nellore,Alluvial Soil,Fine,6.5,32,32,33,3.5,High,Good,High,Turmeric,High,25,1597,NPK Fertilizer,94,Use organic mulch and avoid water stagnation.
+Nellore,Sandy Soil,Coarse,6.7,33,24,31,2.7,Medium,Good,Medium,Sunflower,Medium,28,546,NPK Fertilizer,83,Prefer well-drained soil and full sun exposure.
+Kurnool,Red Soil,Medium,6.7,57,48,60,3.7,High,Moderate,High,Rice,High,32,1351,NPK Fertilizer,87,Maintain saturated soil and good weed control.
+Kurnool,Red Soil,Medium,7.5,50,40,38,2.4,Medium,Moderate,Medium,Cotton,Medium,30,641,NPK Fertilizer,81,Ensure good drainage and pest monitoring.
+Kurnool,Laterite Soil,Coarse,5.7,39,29,43,2.3,Medium,Poor,Medium,Maize,Medium,23,619,NPK Fertilizer,77,Use hybrid seeds and proper spacing.
+Kurnool,Sandy Soil,Coarse,5.6,22,31,43,2.3,Low,Good,Medium,Groundnut,Low,32,607,NPK Fertilizer,78,Avoid waterlogging and maintain loose soil.
+Kurnool,Red Soil,Medium,7.4,47,36,68,4.9,High,Moderate,High,Sugarcane,High,34,1133,NPK Fertilizer,97,Maintain high moisture and nutrient-rich soil.
+Kurnool,Laterite Soil,Coarse,6.8,40,28,36,2.5,High,Poor,Medium,Chilli,High,32,731,NPK Fertilizer,86,Use drip irrigation and harvest regularly.
+Kurnool,Red Soil,Medium,6.1,32,29,33,2.2,High,Moderate,High,Tomato,High,28,524,NPK Fertilizer,86,Provide shelter from heat and stake plants.
+Kurnool,Sandy Soil,Coarse,7.1,25,22,39,3.0,Medium,Good,Medium,Onion,Medium,31,397,NPK Fertilizer,88,Maintain uniform moisture and protect bulbs.
+Kurnool,Laterite Soil,Coarse,6.2,51,27,35,3.7,High,Poor,High,Turmeric,High,29,1583,NPK Fertilizer,90,Use organic mulch and avoid water stagnation.
+Kurnool,Red Soil,Medium,6.9,31,23,37,2.5,Medium,Moderate,Medium,Sunflower,Medium,27,652,NPK Fertilizer,77,Prefer well-drained soil and full sun exposure.
+Anantapur,Red Soil,Medium,6.7,59,49,56,4.2,High,Moderate,High,Rice,High,24,1246,NPK Fertilizer,93,Maintain saturated soil and good weed control.
+Anantapur,Red Soil,Medium,6.2,42,31,33,1.8,Medium,Moderate,Medium,Cotton,Medium,19,647,NPK Fertilizer,91,Ensure good drainage and pest monitoring.
+Anantapur,Laterite Soil,Coarse,6.9,40,32,44,3.1,Medium,Poor,Medium,Maize,Medium,32,737,NPK Fertilizer,79,Use hybrid seeds and proper spacing.
+Anantapur,Sandy Soil,Coarse,7.0,35,26,44,2.3,Low,Good,Medium,Groundnut,Low,29,563,NPK Fertilizer,85,Avoid waterlogging and maintain loose soil.
+Anantapur,Red Soil,Medium,7.3,46,43,64,4.2,High,Moderate,High,Sugarcane,High,29,1187,NPK Fertilizer,91,Maintain high moisture and nutrient-rich soil.
+Anantapur,Laterite Soil,Coarse,6.6,27,28,26,2.3,High,Poor,Medium,Chilli,High,29,506,NPK Fertilizer,90,Use drip irrigation and harvest regularly.
+Anantapur,Red Soil,Medium,6.2,43,27,40,2.6,High,Moderate,High,Tomato,High,29,514,NPK Fertilizer,90,Provide shelter from heat and stake plants.
+Anantapur,Sandy Soil,Coarse,6.2,28,17,37,1.8,Medium,Good,Medium,Onion,Medium,32,401,NPK Fertilizer,85,Maintain uniform moisture and protect bulbs.
+Anantapur,Laterite Soil,Coarse,6.0,30,45,46,3.2,High,Poor,High,Turmeric,High,33,1520,NPK Fertilizer,83,Use organic mulch and avoid water stagnation.
+Anantapur,Red Soil,Medium,7.0,36,27,39,2.8,Medium,Moderate,Medium,Sunflower,Medium,30,523,NPK Fertilizer,74,Prefer well-drained soil and full sun exposure.
+Chittoor,Red Soil,Medium,6.0,69,40,51,2.7,High,Moderate,High,Rice,High,26,1243,NPK Fertilizer,97,Maintain saturated soil and good weed control.
+Chittoor,Red Soil,Medium,6.8,42,37,42,2.4,Medium,Moderate,Medium,Cotton,Medium,28,550,NPK Fertilizer,90,Ensure good drainage and pest monitoring.
+Chittoor,Laterite Soil,Coarse,6.3,58,43,52,2.5,Medium,Poor,Medium,Maize,Medium,26,651,NPK Fertilizer,76,Use hybrid seeds and proper spacing.
+Chittoor,Red Soil,Medium,5.6,26,30,44,2.6,Low,Moderate,Medium,Groundnut,Low,28,536,NPK Fertilizer,82,Avoid waterlogging and maintain loose soil.
+Chittoor,Loamy Soil,Medium,6.7,56,53,77,4.5,High,Good,High,Sugarcane,High,27,1137,NPK Fertilizer,93,Maintain high moisture and nutrient-rich soil.
+Chittoor,Laterite Soil,Coarse,6.6,32,22,40,2.5,High,Poor,Medium,Chilli,High,23,653,NPK Fertilizer,92,Use drip irrigation and harvest regularly.
+Chittoor,Red Soil,Medium,6.3,43,30,30,3.1,High,Moderate,High,Tomato,High,32,525,NPK Fertilizer,80,Provide shelter from heat and stake plants.
+Chittoor,Loamy Soil,Medium,6.6,29,35,32,2.2,Medium,Good,Medium,Onion,Medium,31,388,NPK Fertilizer,88,Maintain uniform moisture and protect bulbs.
+Chittoor,Laterite Soil,Coarse,6.1,37,38,55,3.2,High,Poor,High,Turmeric,High,24,1334,NPK Fertilizer,93,Use organic mulch and avoid water stagnation.
+Chittoor,Red Soil,Medium,6.7,24,23,35,2.5,Medium,Moderate,Medium,Sunflower,Medium,32,686,NPK Fertilizer,75,Prefer well-drained soil and full sun exposure.
+Prakasam,Red Soil,Medium,5.8,48,38,48,3.0,High,Moderate,High,Rice,High,27,1376,NPK Fertilizer,87,Maintain saturated soil and good weed control.
+Prakasam,Red Soil,Medium,6.3,53,30,39,2.5,Medium,Moderate,Medium,Cotton,Medium,19,598,NPK Fertilizer,89,Ensure good drainage and pest monitoring.
+Prakasam,Loamy Soil,Medium,6.6,60,40,46,2.6,Medium,Good,Medium,Maize,Medium,29,715,NPK Fertilizer,83,Use hybrid seeds and proper spacing.
+Prakasam,Sandy Soil,Coarse,6.1,37,34,45,2.5,Low,Good,Medium,Groundnut,Low,31,578,NPK Fertilizer,78,Avoid waterlogging and maintain loose soil.
+Prakasam,Loamy Soil,Medium,6.2,46,41,80,4.6,High,Good,High,Sugarcane,High,26,1065,NPK Fertilizer,89,Maintain high moisture and nutrient-rich soil.
+Prakasam,Loamy Soil,Medium,7.0,27,23,30,2.5,High,Good,Medium,Chilli,High,30,612,NPK Fertilizer,83,Use drip irrigation and harvest regularly.
+Prakasam,Red Soil,Medium,6.5,30,33,38,2.8,High,Moderate,High,Tomato,High,20,567,NPK Fertilizer,83,Provide shelter from heat and stake plants.
+Prakasam,Sandy Soil,Coarse,6.6,22,31,30,2.5,Medium,Good,Medium,Onion,Medium,25,487,NPK Fertilizer,89,Maintain uniform moisture and protect bulbs.
+Prakasam,Loamy Soil,Medium,5.8,41,26,46,3.5,High,Good,High,Turmeric,High,30,1600,NPK Fertilizer,90,Use organic mulch and avoid water stagnation.
+Prakasam,Red Soil,Medium,6.7,31,29,30,2.7,Medium,Moderate,Medium,Sunflower,Medium,24,681,NPK Fertilizer,79,Prefer well-drained soil and full sun exposure.
+Warangal,Black Soil,Fine,6.0,66,53,46,3.7,High,Moderate,High,Rice,High,31,1140,NPK Fertilizer,96,Maintain saturated soil and good weed control.
+Karimnagar,Red Soil,Medium,6.0,38,28,33,2.7,High,Moderate,High,Turmeric,High,29,1263,NPK Fertilizer,93,Use organic mulch and avoid water stagnation.
+Nizamabad,Black Soil,Fine,7.4,46,56,66,3.1,High,Moderate,High,Sugarcane,High,34,1163,NPK Fertilizer,98,Maintain high moisture and nutrient-rich soil.
+Medak,Red Soil,Medium,6.2,23,34,30,2.8,Low,Moderate,Medium,Red Gram (Tur),Low,23,587,NPK Fertilizer,81,Use deep sowing and keep weed-free in early stages.
+Adilabad,Sandy Soil,Coarse,6.8,29,14,18,2.1,Low,Good,Low,Millets,Low,22,493,Organic Compost,81,Use hardy varieties and manage soil moisture sparingly.
+Guntur,Loamy Soil,Medium,6.4,41,20,30,2.9,High,Good,Medium,Chilli,High,32,734,NPK Fertilizer,86,Use drip irrigation and harvest regularly.
+Krishna,Alluvial Soil,Fine,6.0,61,50,79,5.2,High,Good,High,Banana,High,32,1366,NPK Fertilizer,97,Ensure constant moisture and good organic matter.
+Nellore,Sandy Soil,Coarse,6.9,25,22,35,2.8,Medium,Good,Medium,Onion,Medium,18,508,NPK Fertilizer,78,Maintain uniform moisture and protect bulbs.
+Kurnool,Red Soil,Medium,6.7,27,20,28,2.9,Low,Moderate,Low,Bengal Gram (Chana),Low,19,458,Organic Compost,75,Use inoculated seed and avoid excessive moisture.
+Anantapur,Red Soil,Medium,6.8,39,31,34,1.8,Low,Moderate,Medium,Groundnut,Low,26,497,NPK Fertilizer,76,Avoid waterlogging and maintain loose soil.
+Chittoor,Red Soil,Medium,6.6,26,40,41,2.3,High,Moderate,High,Tomato,High,30,400,NPK Fertilizer,88,Provide shelter from heat and stake plants.
+Prakasam,Red Soil,Medium,6.5,25,27,43,2.5,Medium,Moderate,Medium,Sunflower,Medium,26,628,NPK Fertilizer,84,Prefer well-drained soil and full sun exposure.

@@ -1,0 +1,133 @@
+district,season,soil_type,land_size_acres,temperature_c,rainfall_mm,humidity_percent,irrigation_available,soil_ph,nitrogen_level,phosphorus_level,potassium_level,recommended_crop,crop_duration_days,expected_yield_ton_per_acre,water_requirement,fertilizer_need,market_demand,expected_profit_level,recommended_farming_tip
+Warangal,Kharif,Clayey Soil,1,28,1025,77,Yes,6.0,26,31,54,Rice,97,2.91,High,High,High,High,Keep fields flooded and maintain weed control.
+Warangal,Kharif,Clayey Soil,1,25,1011,77,Yes,6.7,21,27,32,Rice,214,2.79,High,High,High,High,Keep fields flooded and maintain weed control.
+Warangal,Kharif,Loamy Soil,5,25,681,63,Yes,6.4,29,16,41,Cotton,101,0.86,Moderate,High,High,High,Ensure well-drained soil and spray for bollworms.
+Warangal,Kharif,Black Soil,6,30,735,51,Yes,7.0,54,13,44,Cotton,95,1.19,Moderate,High,High,High,Ensure well-drained soil and spray for bollworms.
+Warangal,Kharif,Loamy Soil,4,23,611,67,Yes,7.1,25,37,34,Maize,100,4.57,Moderate,Moderate,High,High,Use hybrid seeds and keep adequate spacing.
+Warangal,Kharif,Loamy Soil,6,24,694,71,Yes,6.2,37,32,24,Maize,230,4.95,Moderate,Moderate,High,High,Use hybrid seeds and keep adequate spacing.
+Warangal,Kharif,Red Soil,3,31,497,58,No,7.5,60,32,55,Green Gram (Moong),131,0.77,Low,Low,Medium,Medium,Harvest on time to avoid pod shattering.
+Warangal,Kharif,Red Soil,4,24,480,62,No,6.3,33,39,56,Green Gram (Moong),155,0.59,Low,Low,Medium,Medium,Harvest on time to avoid pod shattering.
+Warangal,Kharif,Loamy Soil,7,31,536,63,No,6.0,67,27,54,Red Gram (Tur),142,1.07,Low,Low,Medium,Medium,Use deep sowing and keep crop weed-free early.
+Warangal,Kharif,Loamy Soil,7,29,556,59,No,6.7,25,34,23,Red Gram (Tur),103,0.78,Low,Low,Medium,Medium,Use deep sowing and keep crop weed-free early.
+Karimnagar,Kharif,Clayey Soil,7,25,1097,82,Yes,6.8,49,26,36,Rice,216,3.1,High,High,High,High,Keep fields flooded and maintain weed control.
+Karimnagar,Kharif,Clayey Soil,2,32,1284,78,Yes,7.1,41,13,38,Rice,186,2.61,High,High,High,High,Keep fields flooded and maintain weed control.
+Karimnagar,Kharif,Red Soil,5,30,795,65,Yes,6.7,26,37,60,Maize,151,5.26,Moderate,Moderate,High,High,Use hybrid seeds and keep adequate spacing.
+Karimnagar,Kharif,Red Soil,3,27,795,65,Yes,6.7,69,39,53,Maize,75,4.9,Moderate,Moderate,High,High,Use hybrid seeds and keep adequate spacing.
+Karimnagar,Summer,Loamy Soil,1,23,1385,79,Yes,6.2,35,38,56,Turmeric,95,2.27,High,High,High,High,Use organic mulch and avoid water stagnation.
+Karimnagar,Summer,Loamy Soil,2,30,1264,74,Yes,6.9,55,15,36,Turmeric,210,2.9,High,High,High,High,Use organic mulch and avoid water stagnation.
+Karimnagar,Kharif,Loamy Soil,4,32,643,58,No,7.0,45,31,43,Groundnut,187,2.13,Low,Moderate,High,High,Maintain loose soil and avoid waterlogging.
+Karimnagar,Kharif,Loamy Soil,2,27,507,56,No,6.4,57,27,34,Groundnut,225,1.65,Low,Moderate,High,High,Maintain loose soil and avoid waterlogging.
+Karimnagar,Kharif,Red Soil,1,25,517,46,Yes,7.3,24,26,35,Sunflower,146,1.6,Moderate,Moderate,Medium,Medium,Plant in well-drained soil with full sun exposure.
+Karimnagar,Kharif,Red Soil,3,31,647,60,Yes,6.2,50,35,46,Sunflower,123,1.26,Moderate,Moderate,Medium,Medium,Plant in well-drained soil with full sun exposure.
+Nizamabad,Summer,Loamy Soil,6,28,1410,84,Yes,7.3,23,31,26,Turmeric,90,2.52,High,High,High,High,Use organic mulch and avoid water stagnation.
+Nizamabad,Summer,Loamy Soil,2,25,1298,76,Yes,6.7,28,23,31,Turmeric,146,2.57,High,High,High,High,Use organic mulch and avoid water stagnation.
+Nizamabad,Summer,Alluvial Soil,8,32,1050,76,Yes,6.9,54,36,20,Sugarcane,330,89.38,High,High,High,High,Maintain permanent irrigation and apply micronutrients.
+Nizamabad,Summer,Alluvial Soil,3,30,1248,90,Yes,6.2,45,38,23,Sugarcane,330,73.29,High,High,High,High,Maintain permanent irrigation and apply micronutrients.
+Nizamabad,Kharif,Clayey Soil,7,28,1132,79,Yes,6.5,66,35,55,Rice,199,2.61,High,High,High,High,Keep fields flooded and maintain weed control.
+Nizamabad,Kharif,Alluvial Soil,4,24,1196,71,Yes,7.1,23,11,57,Rice,197,2.85,High,High,High,High,Keep fields flooded and maintain weed control.
+Nizamabad,Rabi,Loamy Soil,1,24,370,52,Yes,5.9,24,31,35,Onion,178,15.84,Moderate,Moderate,High,High,Ensure uniform bulb size with even moisture.
+Nizamabad,Rabi,Loamy Soil,1,25,370,56,Yes,6.9,56,26,40,Onion,141,16.43,Moderate,Moderate,High,High,Ensure uniform bulb size with even moisture.
+Nizamabad,Kharif,Loamy Soil,4,28,551,59,No,6.9,39,24,40,Black Gram (Urad),93,0.6,Low,Low,Medium,Medium,Ensure soil is well-drained and avoid waterlogging.
+Nizamabad,Kharif,Red Soil,2,32,504,63,No,6.0,42,38,24,Black Gram (Urad),137,0.75,Low,Low,Medium,Medium,Ensure soil is well-drained and avoid waterlogging.
+Medak,Kharif,Black Soil,8,32,680,64,No,6.8,61,26,20,Red Gram (Tur),216,0.85,Low,Low,Medium,Medium,Use deep sowing and keep crop weed-free early.
+Medak,Kharif,Black Soil,3,28,529,58,No,7.1,29,18,38,Red Gram (Tur),229,0.81,Low,Low,Medium,Medium,Use deep sowing and keep crop weed-free early.
+Medak,Kharif,Loamy Soil,4,26,729,75,Yes,6.2,23,12,60,Maize,183,5.24,Moderate,Moderate,High,High,Use hybrid seeds and keep adequate spacing.
+Medak,Kharif,Red Soil,1,27,797,64,Yes,6.9,36,15,48,Maize,216,5.06,Moderate,Moderate,High,High,Use hybrid seeds and keep adequate spacing.
+Medak,Kharif,Black Soil,2,26,676,51,Yes,7.2,57,27,29,Cotton,185,0.89,Moderate,High,High,High,Ensure well-drained soil and spray for bollworms.
+Medak,Kharif,Loamy Soil,6,25,783,56,Yes,7.0,62,13,42,Cotton,218,1.42,Moderate,High,High,High,Ensure well-drained soil and spray for bollworms.
+Medak,Kharif,Sandy Soil,3,27,441,55,No,7.3,21,15,41,Green Gram (Moong),180,0.82,Low,Low,Medium,Medium,Harvest on time to avoid pod shattering.
+Medak,Kharif,Red Soil,5,26,579,53,No,6.5,22,37,50,Green Gram (Moong),131,0.58,Low,Low,Medium,Medium,Harvest on time to avoid pod shattering.
+Medak,Kharif,Loamy Soil,6,26,558,52,Yes,5.8,32,22,41,Sunflower,146,1.72,Moderate,Moderate,Medium,Medium,Plant in well-drained soil with full sun exposure.
+Medak,Kharif,Loamy Soil,6,32,630,57,Yes,7.0,54,20,21,Sunflower,104,1.73,Moderate,Moderate,Medium,Medium,Plant in well-drained soil with full sun exposure.
+Adilabad,Kharif,Red Soil,3,33,417,41,No,6.0,47,21,40,Millets,186,1.36,Low,Low,Medium,Medium,Plant in degraded land to improve soil health.
+Adilabad,Kharif,Sandy Soil,7,33,398,48,No,5.9,47,10,53,Millets,212,1.41,Low,Low,Medium,Medium,Plant in degraded land to improve soil health.
+Adilabad,Kharif,Black Soil,6,31,635,60,Yes,6.9,62,37,27,Cotton,151,1.15,Moderate,High,High,High,Ensure well-drained soil and spray for bollworms.
+Adilabad,Kharif,Loamy Soil,6,31,751,54,Yes,6.1,62,40,44,Cotton,119,1.23,Moderate,High,High,High,Ensure well-drained soil and spray for bollworms.
+Adilabad,Kharif,Red Soil,7,30,600,64,Yes,6.3,47,35,57,Soybean,230,1.39,Moderate,Moderate,Medium,Medium,Use inoculated seeds and avoid waterlogging.
+Adilabad,Kharif,Red Soil,8,29,709,70,Yes,7.1,70,33,30,Soybean,96,1.17,Moderate,Moderate,Medium,Medium,Use inoculated seeds and avoid waterlogging.
+Adilabad,Summer,Loamy Soil,2,25,1358,77,Yes,7.2,29,10,22,Turmeric,137,2.99,High,High,High,High,Use organic mulch and avoid water stagnation.
+Adilabad,Summer,Red Soil,8,28,1494,76,Yes,7.0,44,25,45,Turmeric,137,2.32,High,High,High,High,Use organic mulch and avoid water stagnation.
+Adilabad,Summer,Loamy Soil,2,30,1256,80,Yes,7.2,64,26,49,Banana,87,22.79,High,High,High,High,Ensure constant moisture and support plant stands.
+Adilabad,Summer,Loamy Soil,8,26,1318,85,Yes,7.4,48,29,52,Banana,184,24.15,High,High,High,High,Ensure constant moisture and support plant stands.
+Guntur,Rabi,Loamy Soil,3,27,615,68,Yes,7.1,60,18,53,Chilli,199,1.5,High,High,High,High,Use drip irrigation and harvest frequently.
+Guntur,Rabi,Loamy Soil,8,21,682,69,Yes,6.2,41,20,54,Chilli,95,1.11,High,High,High,High,Use drip irrigation and harvest frequently.
+Guntur,Kharif,Black Soil,7,27,709,52,Yes,6.5,41,27,49,Cotton,181,0.84,Moderate,High,High,High,Ensure well-drained soil and spray for bollworms.
+Guntur,Kharif,Loamy Soil,7,34,610,62,Yes,6.6,42,19,44,Cotton,182,1.18,Moderate,High,High,High,Ensure well-drained soil and spray for bollworms.
+Guntur,Rabi,Loamy Soil,8,23,769,76,Yes,6.6,44,20,45,Tobacco,117,2.3,High,High,High,High,Maintain shade in early growth and cure leaves carefully.
+Guntur,Rabi,Loamy Soil,1,26,851,79,Yes,6.9,25,30,47,Tobacco,109,2.32,High,High,High,High,Maintain shade in early growth and cure leaves carefully.
+Guntur,Summer,Loamy Soil,1,28,497,70,Yes,6.2,40,20,44,Tomato,146,27.52,High,High,High,High,Protect from heat and use staking for vines.
+Guntur,Summer,Red Soil,5,25,520,65,Yes,7.1,23,40,42,Tomato,132,26.5,High,High,High,High,Protect from heat and use staking for vines.
+Guntur,Kharif,Clayey Soil,1,27,1002,70,Yes,6.9,35,14,50,Rice,104,2.89,High,High,High,High,Keep fields flooded and maintain weed control.
+Guntur,Kharif,Clayey Soil,8,28,1292,81,Yes,6.1,58,40,27,Rice,116,3.18,High,High,High,High,Keep fields flooded and maintain weed control.
+Krishna,Kharif,Clayey Soil,1,28,1194,82,Yes,6.5,65,16,24,Rice,226,2.98,High,High,High,High,Keep fields flooded and maintain weed control.
+Krishna,Kharif,Clayey Soil,2,28,1250,73,Yes,7.2,56,35,22,Rice,163,2.87,High,High,High,High,Keep fields flooded and maintain weed control.
+Krishna,Summer,Loamy Soil,2,32,1331,85,Yes,5.8,46,36,51,Sugarcane,330,72.11,High,High,High,High,Maintain permanent irrigation and apply micronutrients.
+Krishna,Summer,Loamy Soil,8,35,1078,88,Yes,6.1,53,40,37,Sugarcane,330,82.32,High,High,High,High,Maintain permanent irrigation and apply micronutrients.
+Krishna,Summer,Alluvial Soil,8,30,1387,83,Yes,6.3,35,36,25,Banana,146,24.41,High,High,High,High,Ensure constant moisture and support plant stands.
+Krishna,Summer,Loamy Soil,8,30,1286,75,Yes,6.6,40,15,51,Banana,129,21.77,High,High,High,High,Ensure constant moisture and support plant stands.
+Krishna,Kharif,Loamy Soil,6,28,602,63,No,6.7,53,40,32,Black Gram (Urad),96,0.7,Low,Low,Medium,Medium,Ensure soil is well-drained and avoid waterlogging.
+Krishna,Kharif,Loamy Soil,8,32,644,62,No,7.0,61,32,51,Black Gram (Urad),189,0.92,Low,Low,Medium,Medium,Ensure soil is well-drained and avoid waterlogging.
+Krishna,Kharif,Red Soil,5,25,603,52,Yes,6.3,57,21,50,Sunflower,216,1.52,Moderate,Moderate,Medium,Medium,Plant in well-drained soil with full sun exposure.
+Krishna,Kharif,Loamy Soil,6,27,679,59,Yes,6.3,36,17,27,Sunflower,124,1.39,Moderate,Moderate,Medium,Medium,Plant in well-drained soil with full sun exposure.
+Kurnool,Rabi,Red Soil,4,21,473,49,No,7.0,68,26,58,Bengal Gram (Chana),147,1.39,Low,Low,Medium,Medium,Use inoculated seeds and space rows properly.
+Kurnool,Rabi,Red Soil,5,21,442,47,No,6.3,65,27,28,Bengal Gram (Chana),145,0.92,Low,Low,Medium,Medium,Use inoculated seeds and space rows properly.
+Kurnool,Rabi,Loamy Soil,5,18,475,51,Yes,7.3,56,19,50,Onion,197,18.08,Moderate,Moderate,High,High,Ensure uniform bulb size with even moisture.
+Kurnool,Rabi,Loamy Soil,1,20,472,51,Yes,7.2,45,25,24,Onion,222,19.41,Moderate,Moderate,High,High,Ensure uniform bulb size with even moisture.
+Kurnool,Kharif,Sandy Soil,3,26,594,59,No,5.9,35,13,55,Groundnut,181,1.92,Low,Moderate,High,High,Maintain loose soil and avoid waterlogging.
+Kurnool,Kharif,Sandy Soil,7,31,563,59,No,7.3,47,19,56,Groundnut,233,1.54,Low,Moderate,High,High,Maintain loose soil and avoid waterlogging.
+Kurnool,Kharif,Black Soil,4,35,708,58,Yes,6.9,30,17,31,Cotton,216,0.85,Moderate,High,High,High,Ensure well-drained soil and spray for bollworms.
+Kurnool,Kharif,Black Soil,7,32,840,59,Yes,5.9,38,32,38,Cotton,191,0.85,Moderate,High,High,High,Ensure well-drained soil and spray for bollworms.
+Kurnool,Kharif,Sandy Soil,5,34,500,46,No,6.5,54,17,29,Millets,143,1.5,Low,Low,Medium,Medium,Plant in degraded land to improve soil health.
+Kurnool,Kharif,Sandy Soil,1,26,428,49,No,6.5,49,32,39,Millets,178,1.57,Low,Low,Medium,Medium,Plant in degraded land to improve soil health.
+Nellore,Kharif,Alluvial Soil,8,25,1206,71,Yes,7.3,67,20,58,Rice,139,2.52,High,High,High,High,Keep fields flooded and maintain weed control.
+Nellore,Kharif,Clayey Soil,1,28,1195,71,Yes,7.1,31,25,53,Rice,188,3.14,High,High,High,High,Keep fields flooded and maintain weed control.
+Nellore,Kharif,Red Soil,7,31,473,70,No,6.4,41,20,26,Black Gram (Urad),116,0.73,Low,Low,Medium,Medium,Ensure soil is well-drained and avoid waterlogging.
+Nellore,Kharif,Loamy Soil,5,30,644,56,No,6.6,40,18,40,Black Gram (Urad),104,0.99,Low,Low,Medium,Medium,Ensure soil is well-drained and avoid waterlogging.
+Nellore,Kharif,Sandy Soil,1,32,518,63,No,5.9,53,21,59,Green Gram (Moong),202,0.75,Low,Low,Medium,Medium,Harvest on time to avoid pod shattering.
+Nellore,Kharif,Red Soil,4,28,540,54,No,7.4,48,38,51,Green Gram (Moong),106,0.51,Low,Low,Medium,Medium,Harvest on time to avoid pod shattering.
+Nellore,Rabi,Loamy Soil,3,20,491,50,Yes,6.7,25,17,27,Onion,193,21.63,Moderate,Moderate,High,High,Ensure uniform bulb size with even moisture.
+Nellore,Rabi,Loamy Soil,8,20,480,54,Yes,6.5,50,25,35,Onion,191,18.86,Moderate,Moderate,High,High,Ensure uniform bulb size with even moisture.
+Nellore,Summer,Alluvial Soil,4,32,1391,79,Yes,7.3,37,34,46,Banana,162,24.67,High,High,High,High,Ensure constant moisture and support plant stands.
+Nellore,Summer,Alluvial Soil,1,28,1385,84,Yes,7.2,57,31,51,Banana,113,22.23,High,High,High,High,Ensure constant moisture and support plant stands.
+Anantapur,Kharif,Loamy Soil,6,29,591,63,No,6.4,40,37,32,Groundnut,136,1.9,Low,Moderate,High,High,Maintain loose soil and avoid waterlogging.
+Anantapur,Kharif,Sandy Soil,7,24,531,62,No,7.0,44,22,29,Groundnut,201,2.18,Low,Moderate,High,High,Maintain loose soil and avoid waterlogging.
+Anantapur,Kharif,Sandy Soil,6,25,462,43,No,6.7,49,10,29,Millets,179,1.52,Low,Low,Medium,Medium,Plant in degraded land to improve soil health.
+Anantapur,Kharif,Sandy Soil,2,31,550,48,No,6.4,64,22,25,Millets,159,1.51,Low,Low,Medium,Medium,Plant in degraded land to improve soil health.
+Anantapur,Kharif,Loamy Soil,6,32,683,60,Yes,7.3,22,29,24,Sunflower,135,1.58,Moderate,Moderate,Medium,Medium,Plant in well-drained soil with full sun exposure.
+Anantapur,Kharif,Loamy Soil,4,23,611,48,Yes,7.1,65,37,26,Sunflower,188,1.3,Moderate,Moderate,Medium,Medium,Plant in well-drained soil with full sun exposure.
+Anantapur,Kharif,Loamy Soil,1,25,766,51,Yes,6.3,43,23,29,Cotton,137,1.17,Moderate,High,High,High,Ensure well-drained soil and spray for bollworms.
+Anantapur,Kharif,Black Soil,3,27,640,62,Yes,6.9,35,25,57,Cotton,111,0.96,Moderate,High,High,High,Ensure well-drained soil and spray for bollworms.
+Anantapur,Summer,Red Soil,8,28,570,65,Yes,7.3,49,38,38,Tomato,214,21.58,High,High,High,High,Protect from heat and use staking for vines.
+Anantapur,Summer,Red Soil,6,33,476,75,Yes,7.4,64,18,49,Tomato,152,21.99,High,High,High,High,Protect from heat and use staking for vines.
+Chittoor,Summer,Red Soil,8,25,460,71,Yes,6.8,56,19,38,Tomato,80,29.78,High,High,High,High,Protect from heat and use staking for vines.
+Chittoor,Summer,Red Soil,5,24,544,75,Yes,7.1,23,39,58,Tomato,202,28.33,High,High,High,High,Protect from heat and use staking for vines.
+Chittoor,Kharif,Loamy Soil,4,33,540,58,No,6.9,59,18,28,Groundnut,235,1.57,Low,Moderate,High,High,Maintain loose soil and avoid waterlogging.
+Chittoor,Kharif,Sandy Soil,5,31,458,64,No,6.4,28,12,38,Groundnut,158,2.02,Low,Moderate,High,High,Maintain loose soil and avoid waterlogging.
+Chittoor,Kharif,Sandy Soil,4,26,488,51,No,6.7,37,36,30,Millets,140,1.55,Low,Low,Medium,Medium,Plant in degraded land to improve soil health.
+Chittoor,Kharif,Red Soil,5,29,379,54,No,7.4,29,34,34,Millets,176,1.58,Low,Low,Medium,Medium,Plant in degraded land to improve soil health.
+Chittoor,Summer,Loamy Soil,2,30,1007,83,Yes,6.7,49,21,36,Sugarcane,330,81.69,High,High,High,High,Maintain permanent irrigation and apply micronutrients.
+Chittoor,Summer,Loamy Soil,2,34,1119,90,Yes,5.8,55,20,59,Sugarcane,330,74.43,High,High,High,High,Maintain permanent irrigation and apply micronutrients.
+Chittoor,Kharif,Clayey Soil,8,28,1232,83,Yes,6.0,22,40,22,Rice,152,3.2,High,High,High,High,Keep fields flooded and maintain weed control.
+Chittoor,Kharif,Clayey Soil,2,27,1175,74,Yes,6.5,43,31,54,Rice,182,2.91,High,High,High,High,Keep fields flooded and maintain weed control.
+Prakasam,Kharif,Black Soil,7,25,625,68,No,7.4,37,11,43,Red Gram (Tur),130,0.92,Low,Low,Medium,Medium,Use deep sowing and keep crop weed-free early.
+Prakasam,Kharif,Black Soil,6,25,675,66,No,6.7,61,21,23,Red Gram (Tur),176,0.84,Low,Low,Medium,Medium,Use deep sowing and keep crop weed-free early.
+Prakasam,Kharif,Red Soil,8,25,569,56,No,6.9,58,10,23,Green Gram (Moong),160,0.6,Low,Low,Medium,Medium,Harvest on time to avoid pod shattering.
+Prakasam,Kharif,Red Soil,4,25,595,56,No,6.8,34,20,29,Green Gram (Moong),227,0.5,Low,Low,Medium,Medium,Harvest on time to avoid pod shattering.
+Prakasam,Kharif,Sandy Soil,3,32,514,57,No,6.0,21,14,20,Groundnut,166,2.05,Low,Moderate,High,High,Maintain loose soil and avoid waterlogging.
+Prakasam,Kharif,Sandy Soil,6,24,494,59,No,5.9,67,23,53,Groundnut,104,2.02,Low,Moderate,High,High,Maintain loose soil and avoid waterlogging.
+Prakasam,Kharif,Loamy Soil,8,27,631,48,Yes,6.6,34,40,59,Sunflower,86,1.64,Moderate,Moderate,Medium,Medium,Plant in well-drained soil with full sun exposure.
+Prakasam,Kharif,Loamy Soil,8,32,507,46,Yes,7.5,45,23,26,Sunflower,200,1.63,Moderate,Moderate,Medium,Medium,Plant in well-drained soil with full sun exposure.
+Prakasam,Rabi,Sandy Soil,2,17,432,59,Yes,6.1,28,18,59,Onion,237,19.1,Moderate,Moderate,High,High,Ensure uniform bulb size with even moisture.
+Prakasam,Rabi,Sandy Soil,7,25,485,54,Yes,6.6,58,23,26,Onion,104,20.97,Moderate,Moderate,High,High,Ensure uniform bulb size with even moisture.
+Warangal,Rabi,Loamy Soil,4,19,358,53,Yes,6.4,49,22,46,Wheat,99,2.99,Moderate,Moderate,Medium,Medium,Use timely irrigation and apply nitrogen in split doses.
+Karimnagar,Summer,Red Soil,3,29,439,75,Yes,7.4,24,12,25,Tomato,98,24.32,High,High,High,High,Protect from heat and use staking for vines.
+Nizamabad,Kharif,Loamy Soil,2,30,615,70,Yes,6.9,46,21,47,Maize,88,5.45,Moderate,Moderate,High,High,Use hybrid seeds and keep adequate spacing.
+Medak,Rabi,Loamy Soil,3,19,497,53,No,6.2,62,25,34,Bengal Gram (Chana),102,1.08,Low,Low,Medium,Medium,Use inoculated seeds and space rows properly.
+Adilabad,Summer,Alluvial Soil,1,28,1346,82,Yes,7.2,55,34,59,Banana,232,23.37,High,High,High,High,Ensure constant moisture and support plant stands.
+Guntur,Kharif,Red Soil,5,26,607,65,Yes,6.3,68,19,41,Maize,164,4.01,Moderate,Moderate,High,High,Use hybrid seeds and keep adequate spacing.
+Krishna,Rabi,Loamy Soil,5,22,402,42,Yes,6.0,60,10,25,Wheat,210,2.93,Moderate,Moderate,Medium,Medium,Use timely irrigation and apply nitrogen in split doses.
+Kurnool,Summer,Loamy Soil,4,27,540,56,Yes,6.3,40,34,56,Sunflower,227,1.25,Moderate,Moderate,Medium,Medium,Plant in well-drained soil with full sun exposure.
+Nellore,Kharif,Clayey Soil,2,26,1286,71,Yes,6.9,37,24,47,Rice,199,2.92,High,High,High,High,Keep fields flooded and maintain weed control.
+Anantapur,Rabi,Loamy Soil,3,21,481,46,No,6.4,27,19,57,Bengal Gram (Chana),199,1.16,Low,Low,Medium,Medium,Use inoculated seeds and space rows properly.
+Chittoor,Summer,Loamy Soil,1,25,1402,71,Yes,5.8,39,40,33,Turmeric,110,2.81,High,High,High,High,Use organic mulch and avoid water stagnation.
+Prakasam,Kharif,Loamy Soil,3,23,601,75,Yes,7.1,31,14,44,Maize,211,5.06,Moderate,Moderate,High,High,Use hybrid seeds and keep adequate spacing.
