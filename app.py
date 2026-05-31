@@ -2,7 +2,6 @@ import streamlit as st
 
 from frontend.crop_ui import show_crop_ui
 from modules.market_price import show_market_prices
-from modules.nearby_services import show_nearby_services
 
 # If you later move to full modules, keep these ready:
 # from chatbot_ui import *
@@ -61,7 +60,8 @@ menu = st.sidebar.selectbox(
     "🚜 Menu",
     [
         "Home",
-        "Crop Recommendation"
+        "Crop Recommendation",
+        "Market Prices"
     ]
 )
 
@@ -89,3 +89,6 @@ if menu == "Home":
 # ----------------------------
 elif menu == "Crop Recommendation":
     show_crop_ui()
+
+elif menu == "Market Prices":
+    show_market_prices()

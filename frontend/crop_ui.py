@@ -1,65 +1,6 @@
 import streamlit as st
 import pandas as pd
 
-# ----------------------------
-# PAGE CONFIG
-# ----------------------------
-st.set_page_config(
-    page_title="RythuMitra AI - Crop Planner",
-    layout="wide",
-    page_icon="🌱"
-)
-
-# ----------------------------
-# THEME CSS 🌿
-# ----------------------------
-st.markdown("""
-<style>
-    .main {
-        background-color: #f4fbf6;
-    }
-
-    .title {
-        text-align: center;
-        font-size: 34px;
-        font-weight: bold;
-        color: #2d6a4f;
-    }
-
-    .subtitle {
-        text-align: center;
-        color: #40916c;
-        margin-bottom: 20px;
-    }
-
-    .card {
-        background-color: white;
-        padding: 18px;
-        border-radius: 15px;
-        box-shadow: 0px 2px 10px rgba(0,0,0,0.08);
-        margin-top: 10px;
-    }
-
-    .tag {
-        background: #d1f7d6;
-        padding: 4px 8px;
-        border-radius: 8px;
-        font-size: 12px;
-        color: #2d6a4f;
-        margin-right: 5px;
-    }
-</style>
-""", unsafe_allow_html=True)
-
-# ----------------------------
-# HEADER
-# ----------------------------
-st.markdown("<div class='title'>🌱 Smart Crop Recommendation System</div>", unsafe_allow_html=True)
-st.markdown("<div class='subtitle'>AI-powered crop suggestions based on soil, season & water availability</div>", unsafe_allow_html=True)
-
-# ----------------------------
-# MOCK AI MODEL (Rule-based replacement for modules.crop_recommendation)
-# ----------------------------
 def recommend_crop(district, season, soil, water):
     base_data = [
         {
@@ -111,60 +52,94 @@ def recommend_crop(district, season, soil, water):
 
     return sorted(base_data, key=lambda x: x["score"], reverse=True)
 
-# ----------------------------
-# INPUT UI 🧑‍🌾
-# ----------------------------
-col1, col2, col3, col4 = st.columns(4)
 
-with col1:
-    district = st.selectbox("📍 District", ["Warangal", "Karimnagar", "Nizamabad", "Medak", "Adilabad"])
+def show_crop_ui():
+    st.markdown("""
+    <style>
+        .main {
+            background-color: #f4fbf6;
+        }
 
-with col2:
-    season = st.selectbox("🌦️ Season", ["Kharif", "Rabi", "Summer"])
+        .title {
+            text-align: center;
+            font-size: 34px;
+            font-weight: bold;
+            color: #2d6a4f;
+        }
 
-with col3:
-    soil = st.selectbox("🌱 Soil Type", ["Black", "Red", "Sandy"])
+        .subtitle {
+            text-align: center;
+            color: #40916c;
+            margin-bottom: 20px;
+        }
 
-with col4:
-    water = st.selectbox("💧 Water Availability", ["High", "Medium", "Low"])
+        .card {
+            background-color: white;
+            padding: 18px;
+            border-radius: 15px;
+            box-shadow: 0px 2px 10px rgba(0,0,0,0.08);
+            margin-top: 10px;
+        }
 
-# ----------------------------
-# ACTION BUTTON 🚀
-# ----------------------------
-if st.button("🌾 Recommend Crops"):
-    results = recommend_crop(district, season, soil, water)
+        .tag {
+            background: #d1f7d6;
+            padding: 4px 8px;
+            border-radius: 8px;
+            font-size: 12px;
+            color: #2d6a4f;
+            margin-right: 5px;
+        }
+    </style>
+    """, unsafe_allow_html=True)
 
-    st.write("---")
-    st.subheader("🌾 Top Crop Recommendations")
+    st.markdown("<div class='title'>🌱 Smart Crop Recommendation System</div>", unsafe_allow_html=True)
+    st.markdown("<div class='subtitle'>AI-powered crop suggestions based on soil, season & water availability</div>", unsafe_allow_html=True)
 
-    if not results:
-        st.warning("No suitable crops found for selected conditions.")
-    else:
-        cols = st.columns(3)
+    col1, col2, col3, col4 = st.columns(4)
 
-        for i, r in enumerate(results):
-            with cols[i % 3]:
-                st.markdown(f"""
-                <div class='card'>
-                    <h4>🌱 {r['crop']}</h4>
-                    <p><span class='tag'>📊 Score: {r['score']}</span></p>
-                    <p>💰 {r['profit']}</p>
-                    <p>⚠️ {r['risk']}</p>
-                    <p>📌 {r['reason']}</p>
-                </div>
-                """, unsafe_allow_html=True)
+    with col1:
+        district = st.selectbox("📍 District", ["Warangal", "Karimnagar", "Nizamabad", "Medak", "Adilabad"])
 
-    # ----------------------------
-    # SUMMARY INSIGHTS 📌
-    # ----------------------------
-    st.write("---")
-    st.subheader("📌 AI Farming Insights")
+    with col2:
+        season = st.selectbox("🌦️ Season", ["Kharif", "Rabi", "Summer"])
 
-    st.markdown(f"""
-    - 🌾 Selected Season: **{season}**
-    - 🌱 Soil Type: **{soil}**
-    - 💧 Water Level: **{water}**
-    - 📍 District: **{district}**
+    with col3:
+        soil = st.selectbox("🌱 Soil Type", ["Black", "Red", "Sandy"])
 
-    💡 AI suggests focusing on crops with **low water requirement** and **soil compatibility** for better yield.
-    """)
+    with col4:
+        water = st.selectbox("💧 Water Availability", ["High", "Medium", "Low"])
+
+    if st.button("🌾 Recommend Crops"):
+        results = recommend_crop(district, season, soil, water)
+
+        st.write("---")
+        st.subheader("🌾 Top Crop Recommendations")
+
+        if not results:
+            st.warning("No suitable crops found for selected conditions.")
+        else:
+            cols = st.columns(3)
+
+            for i, r in enumerate(results):
+                with cols[i % 3]:
+                    st.markdown(f"""
+                    <div class='card'>
+                        <h4>🌱 {r['crop']}</h4>
+                        <p><span class='tag'>📊 Score: {r['score']}</span></p>
+                        <p>💰 {r['profit']}</p>
+                        <p>⚠️ {r['risk']}</p>
+                        <p>📌 {r['reason']}</p>
+                    </div>
+                    """, unsafe_allow_html=True)
+
+        st.write("---")
+        st.subheader("📌 AI Farming Insights")
+
+        st.markdown(f"""
+        - 🌾 Selected Season: **{season}**
+        - 🌱 Soil Type: **{soil}**
+        - 💧 Water Level: **{water}**
+        - 📍 District: **{district}**
+
+        💡 AI suggests focusing on crops with **low water requirement** and **soil compatibility** for better yield.
+        """)
