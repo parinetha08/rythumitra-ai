@@ -1,5 +1,14 @@
 import streamlit as st
 
+# Import UI functions from the frontend package
+from frontend.crop_ui import show_crop_ui
+from frontend.chatbot_ui import show_chatbot_ui
+from frontend.dashboard import show_dashboard_ui
+from frontend.weather_ui import show_weather_ui
+from frontend.market_ui import show_market_ui
+from frontend.schemes_ui import show_schemes_ui
+from frontend.nearby_services_ui import show_nearby_services_ui
+# from disease_ui import *
 from frontend.chatbot_ui import show_chatbot_ui
 from frontend.crop_ui import show_crop_ui
 from frontend.dashboard import show_dashboard_ui
