@@ -34,6 +34,7 @@ def recommend_crop(season):
         ]
     }
 
+<<<<<<< HEAD
     if season in crops:
         crop_list = crops[season]
         return (
@@ -44,4 +45,10 @@ def recommend_crop(season):
     return (
         ["No crop recommendation found"],
         f"⚠️ Invalid season '{season}'. Please enter Kharif, Rabi, or Summer."
+=======
+    # Fallback to a clear error array if a season doesn't match
+    return crops.get(
+        season,
+        ["No crop recommendation found for this season"]
+>>>>>>> ff234495eff6305380efb211de895f8e8ea85b59
     )

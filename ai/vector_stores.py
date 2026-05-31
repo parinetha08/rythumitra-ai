@@ -1,5 +1,7 @@
 import os
 from langchain_community.vectorstores import FAISS
+import os
+from langchain_community.vectorstores import FAISS
 
 DB_PATH = "vector_db"
 
