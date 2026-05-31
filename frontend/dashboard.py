@@ -4,6 +4,7 @@ from pathlib import Path
 import pandas as pd
 import plotly.express as px
 import streamlit as st
+import streamlit.components.v1 as components
 
 
 ASSET_DIR = Path(__file__).resolve().parents[1] / "assets"
@@ -253,7 +254,7 @@ def show_dashboard_ui():
     }
     _inject_css(images)
 
-    st.markdown(
+    components.html(
         """
         <div class="home-wrap">
             <section class="image-stage">
@@ -289,7 +290,8 @@ def show_dashboard_ui():
             </section>
         </div>
         """,
-        unsafe_allow_html=True,
+        height=520,
+        scrolling=False,
     )
 
     st.markdown('<div class="section-title">Today\'s Glance</div>', unsafe_allow_html=True)

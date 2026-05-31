@@ -3,6 +3,16 @@ fastapi
 uvicorn
 pandas
 numpy
+requests
+transformers
+langchain
+langchain-huggingface
+langchain-community
+deep-translator
+langdetect
+whisper
+gtts
+faiss-cpu
 
 plotly
 
