@@ -1,0 +1,11 @@
+name: RythuMitra AI
+description: "RythuMitra AI is a Python and Streamlit farmer support platform for crop recommendations, weather insights, market prices, schemes, nearby services, and AI chatbot assistance."
+repository: "https://code.swecha.org/parinetha08/rythumitra-ai"
+license: AGPL-3.0-or-later
+topics:
+  - agriculture
+  - farmers
+  - streamlit
+  - python
+  - ai
+  - telangana
