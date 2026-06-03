@@ -6,6 +6,7 @@ stages:
   - security
   - test
   - changelog
+  - release
 
 default:
   image: python:3.11-slim
@@ -90,3 +91,17 @@ git_cliff:
     - git-cliff --config cliff.toml --output CHANGELOG.md
   rules:
     - if: '$CI_COMMIT_BRANCH == "main"'
+
+release:
+  stage: release
+  image: registry.gitlab.com/gitlab-org/release-cli:latest
+  before_script: []
+  script:
+    - echo "Creating GitLab release for $CI_COMMIT_TAG"
+  release:
+    name: "RythuMitra AI $CI_COMMIT_TAG"
+    description: "Compliance release for RythuMitra AI."
+    tag_name: "$CI_COMMIT_TAG"
+    ref: "$CI_COMMIT_SHA"
+  rules:
+    - if: '$CI_COMMIT_TAG'
