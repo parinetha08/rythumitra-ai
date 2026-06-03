@@ -1,0 +1,66 @@
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+exclude = [
+  ".git",
+  ".mypy_cache",
+  ".pytest_cache",
+  ".ruff_cache",
+  ".venv",
+  "venv",
+  "env",
+  "notebooks",
+]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "S"]
+ignore = ["S101"]
+
+[tool.mypy]
+python_version = "3.11"
+ignore_missing_imports = true
+warn_unused_configs = true
+check_untyped_defs = true
+exclude = "(notebooks|venv|env|\\.venv)/"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+addopts = "--cov=modules --cov-report=term-missing --cov-report=xml --cov-fail-under=1"
+
+[tool.coverage.run]
+branch = true
+source = ["modules"]
+omit = [
+  "tests/*",
+  "notebooks/*",
+  "venv/*",
+  "env/*",
+  ".venv/*",
+]
+
+[tool.coverage.report]
+show_missing = true
+fail_under = 1
+
+[tool.bandit]
+exclude_dirs = ["tests", "notebooks", "venv", "env", ".venv"]
+skips = ["B101"]
+
+[tool.pylint.main]
+ignore = ["notebooks", "venv", "env", ".venv"]
+py-version = "3.11"
+
+[tool.pylint.messages_control]
+disable = [
+  "missing-module-docstring",
+  "missing-function-docstring",
+  "missing-class-docstring",
+  "too-few-public-methods",
+  "import-error",
+]
+
+[tool.vulture]
+paths = ["ai", "backend", "frontend", "maps", "modules", "scripts", "utils", "app.py"]
+min_confidence = 80
+exclude = ["notebooks", "venv", "env", ".venv"]

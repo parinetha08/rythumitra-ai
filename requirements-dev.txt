@@ -1,0 +1,12 @@
+bandit
+coverage
+flake8
+mypy
+pip-audit
+pre-commit
+pylint
+pytest
+pytest-cov
+ruff
+semgrep
+vulture

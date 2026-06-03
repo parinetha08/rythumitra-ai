@@ -1,0 +1,14 @@
+rules:
+  - id: python-dangerous-eval
+    message: Avoid eval/exec on untrusted input.
+    severity: ERROR
+    languages: [python]
+    pattern-either:
+      - pattern: eval(...)
+      - pattern: exec(...)
+
+  - id: python-hardcoded-secret-name
+    message: Avoid hardcoded secret-looking assignments.
+    severity: WARNING
+    languages: [python]
+    pattern-regex: (?i)(api[_-]?key|secret|token|password)\s*=\s*['"][^'"]+['"]

@@ -1,0 +1,11 @@
+title = "RythuMitra AI gitleaks configuration"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Allow documented placeholder values only"
+regexes = [
+  '''your_[a-z_]+_here''',
+  '''YOUR_API_KEY''',
+]
